@@ -1,0 +1,26 @@
+{
+    "bench_r16.pcap": {
+        "packets": 724,
+        "bytes": 663904,
+        "bytes_per_tx": 66390,
+        "bytes_per_sig": 16597
+    },
+    "bench_r32.pcap": {
+        "packets": 722,
+        "bytes": 1175772,
+        "bytes_per_tx": 117577,
+        "bytes_per_sig": 29394
+    },
+    "bench_r24.pcap": {
+        "packets": 725,
+        "bytes": 919970,
+        "bytes_per_tx": 91997,
+        "bytes_per_sig": 22999
+    },
+    "bench_r48.pcap": {
+        "packets": 724,
+        "bytes": 1687904,
+        "bytes_per_tx": 168790,
+        "bytes_per_sig": 42197
+    }
+}
